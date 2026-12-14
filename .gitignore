@@ -1,6 +1,9 @@
 pass.sh
 megalinter-reports/
 
+### Dev container ###
+.devcontainer/.generated/
+
 
 # Created by https://www.toptal.com/developers/gitignore/api/python,intellij+all,linux,macos,windows
 # Edit at https://www.toptal.com/developers/gitignore?templates=python,intellij+all,linux,macos,windows
